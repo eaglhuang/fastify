@@ -1,6 +1,8 @@
 <h1 align="center">Fastify</h1>
 
 ## Errors
+
+<!-- formatting-nit -->
 <a id="errors"></a>
 
 **Table of contents**
