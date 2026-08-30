@@ -274,3 +274,5 @@ const fastify = Fastify({
 
 See the [Pino redaction documentation](https://getpino.io/#/docs/redaction) for
 more details.
+
+Child loggers inherit serializers from the parent logger unless a factory overrides them.
